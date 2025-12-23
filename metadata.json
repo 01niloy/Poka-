@@ -1,0 +1,5 @@
+{
+  "name": "Poka AI - Chat Assistant",
+  "description": "A friendly chat assistant named Poka, powered by Gemini API.",
+  "requestFramePermissions": []
+}
